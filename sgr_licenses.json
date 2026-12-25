@@ -1,3 +1,17 @@
 {
-  "licenses": []
+  "licenses": [
+    {
+      "id": "a2478a55",
+      "client": "",
+      "status": "active",
+      "expiry": "2027-12-25",
+      "key": "A247-8A55-TWPL-UEC3-NHPC",
+      "message": "",
+      "params": {
+        "GracePeriodDias": "5",
+        "AlertaIniciaDia": "7",
+        "MensagemSuporte": "Suporte SoluSoftware: (65) 99999-9999"
+      }
+    }
+  ]
 }
